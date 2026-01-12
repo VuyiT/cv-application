@@ -19,11 +19,16 @@ export default function GeneralInfo() {
     const submitting = status === "submitting";
     const submitted = status === "submitted";
 
+    const handleInputEditing= () => {
+        setStatus("editing");
+    };
+
     if (submitted) {
         return (
             <div>
                 <h1>General Information</h1>
                 <p><b>Name: </b>{firstName}</p>
+                <button onClick={handleInputEditing}>Edit</button>
             </div>
         );
     }
@@ -35,7 +40,7 @@ export default function GeneralInfo() {
         setStatus("submitting");
         await(submitForm());
         setStatus("submitted");
-    }
+    };
 
     return (
         <section>
