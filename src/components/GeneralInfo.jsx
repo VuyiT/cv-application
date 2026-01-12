@@ -16,6 +16,7 @@ export default function GeneralInfo() {
     const [firstName, setFirstName] = useState("");
     const [status, setStatus] = useState("editing");
 
+    const submitting = status === "submitting";
     const submitted = status === "submitted";
 
     if (submitted) {
@@ -31,6 +32,8 @@ export default function GeneralInfo() {
 
     const handleSubmit = async (e) => {
         e.preventDefault();
+        setStatus("submitting");
+        await(submitForm());
         setStatus("submitted");
     }
 
@@ -46,7 +49,14 @@ export default function GeneralInfo() {
                   onChange={handleFirstNameChange}
                 />
                 <button type="submit">Submit</button>
+                {submitting && <p>saving...</p>}
             </form>
         </section>
     );
+}
+
+function submitForm() {
+    return new Promise(resolve => {
+        setTimeout(resolve, 2000);
+    })
 }
