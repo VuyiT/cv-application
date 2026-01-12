@@ -14,13 +14,30 @@ function FormInput({ label, name, type, value, onChange }) {
 
 export default function GeneralInfo() {
     const [firstName, setFirstName] = useState("");
+    const [status, setStatus] = useState("editing");
+
+    const submitted = status === "submitted";
+
+    if (submitted) {
+        return (
+            <div>
+                <h1>General Information</h1>
+                <p><b>Name: </b>{firstName}</p>
+            </div>
+        );
+    }
 
     const handleFirstNameChange = e => setFirstName(e.target.value);
+
+    const handleSubmit = async (e) => {
+        e.preventDefault();
+        setStatus("submitted");
+    }
 
     return (
         <section>
             <h1>General Information</h1>
-            <form action="">
+            <form onSubmit={handleSubmit}>
                 <FormInput 
                   label="First Name"
                   name="fName"
