@@ -13,7 +13,9 @@ function FormInput({ label, name, type, value, onChange }) {
 }
 
 export default function GeneralInfo() {
-    const [firstName, setFirstName] = useState("");
+    const [fullName, setFullName] = useState("");
+    const [email, setEmail] = useState("");
+    const [phoneNumber, setPhoneNumber] = useState("");
     const [status, setStatus] = useState("editing");
 
     const submitting = status === "submitting";
@@ -27,13 +29,15 @@ export default function GeneralInfo() {
         return (
             <div>
                 <h1>General Information</h1>
-                <p><b>Name: </b>{firstName}</p>
+                <p><b>Name: </b>{fullName}</p>
                 <button onClick={handleInputEditing}>Edit</button>
             </div>
         );
     }
 
-    const handleFirstNameChange = e => setFirstName(e.target.value);
+    const handleFullNameChange = e => setFullName(e.target.value);
+    const handleEmailChange = e => setEmail(e.target.value);
+    const handlePhoneNumberChange = e => setPhoneNumber(e.target.value);
 
     const handleSubmit = async (e) => {
         e.preventDefault();
@@ -47,11 +51,25 @@ export default function GeneralInfo() {
             <h1>General Information</h1>
             <form onSubmit={handleSubmit}>
                 <FormInput 
-                  label="First Name"
+                  label="Full Name"
                   name="fName"
                   type="text"
-                  value={firstName}
-                  onChange={handleFirstNameChange}
+                  value={fullName}
+                  onChange={handleFullNameChange}
+                />
+                <FormInput 
+                  label="Email"
+                  name="email"
+                  type="email"
+                  value={email}
+                  onChange={handleEmailChange}
+                />
+                <FormInput 
+                  label="Phone Number"
+                  name="tel"
+                  type="tel"
+                  value={phoneNumber}
+                  onChange={handlePhoneNumberChange}
                 />
                 <button type="submit">Submit</button>
                 {submitting && <p>saving...</p>}
