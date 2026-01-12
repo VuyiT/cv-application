@@ -30,6 +30,8 @@ export default function GeneralInfo() {
             <div>
                 <h1>General Information</h1>
                 <p><b>Name: </b>{fullName}</p>
+                <p><b>Email: </b>{email}</p>
+                <p><b>Phone Number: </b>{phoneNumber}</p>
                 <button onClick={handleInputEditing}>Edit</button>
             </div>
         );
