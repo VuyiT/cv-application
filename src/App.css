@@ -16,3 +16,19 @@ section {
   padding: 50px;
   margin-bottom: 50px;
 }
+
+button {
+  color: white;
+  background-color: blue;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
