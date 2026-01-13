@@ -27,7 +27,7 @@ export default function WorkExp() {
 
     if (submitted) {
         return (
-            <section>
+            <div>
                 <h1>Work Experience</h1>
                 <p><b>Company Name: </b>{compName}</p>
                 <p><b>Position Title: </b>{posTitle}</p>
@@ -35,7 +35,7 @@ export default function WorkExp() {
                 <p><b>Start Date: </b>{startDate}</p>
                 <p><b>End Date: </b>{endDate}</p>
                 <button onClick={handleInputEditing}>Edit</button>
-            </section>
+            </div>
         );
     }
 

@@ -25,14 +25,14 @@ export default function EducationalInfo() {
 
     if (submitted) {
         return (
-            <section>
+            <div>
                 <h1>Educational Experience</h1>
                 <p><b>Name of School: </b>{schoolName}</p>
                 <p><b>Title of Study: </b>{studyTitle}</p>
                 <p><b>Start Date: </b>{startDate}</p>
                 <p><b>End Date: </b>{endDate}</p>
                 <button onClick={handleInputEditing}>Edit</button>
-            </section>
+            </div>
         );
     }
 
