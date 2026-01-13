@@ -17,7 +17,8 @@ export default function EducationalInfo() {
         setStatus("submitting");
         await(submitForm());
         setStatus("submitted");
-    }
+    };
+    const handleInputEditing = () => setStatus("editing");
     
     const submitting = status === "submitting";
     const submitted = status === "submitted";
@@ -30,6 +31,7 @@ export default function EducationalInfo() {
                 <p><b>Title of Study: </b>{studyTitle}</p>
                 <p><b>Start Date: </b>{startDate}</p>
                 <p><b>End Date: </b>{endDate}</p>
+                <button onClick={handleInputEditing}>Edit</button>
             </section>
         );
     }
