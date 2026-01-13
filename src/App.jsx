@@ -9,8 +9,8 @@ function App() {
         <div>
             <h1>Online CV Generator</h1>
             <h2>Generate Your CV Within Minutes</h2>
-            <EducationalInfo />
             <GeneralInfo />
+            <EducationalInfo />
             <WorkExp />
         </div>
     );
