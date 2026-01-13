@@ -6,11 +6,27 @@ export default function EducationalInfo() {
     const [studyTitle, setStudyTitle] = useState("");
     const [startDate, setStartDate] = useState("");
     const [endDate, setEndDate] = useState("");
+    const [status, setStatus] = useState("editing");
 
     const handleSchoolNameChange = e => setSchoolName(e.target.value);
     const handleStudyTitleChange = e => setStudyTitle(e.target.value);
     const handleStartDateChange = e => setStartDate(e.target.value);
     const handleEndDateChange = e => setEndDate(e.target.value);
+    
+    const submitting = status === "submitting";
+    const submitted = status === "submitted";
+
+    if (submitted) {
+        return (
+            <section>
+                <h1>Educational Experience</h1>
+                <p><b>Name of School: </b>{schoolName}</p>
+                <p><b>Title of Study: </b>{studyTitle}</p>
+                <p><b>Start Date: </b>{startDate}</p>
+                <p><b>End Date: </b>{endDate}</p>
+            </section>
+        );
+    }
 
     return (
         <section>
@@ -46,6 +62,7 @@ export default function EducationalInfo() {
                 />
 
                 <button type="submit">Submit</button>
+                {submitting && <p>saving...</p>}
             </form>
         </section>
     );
