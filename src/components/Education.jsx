@@ -38,7 +38,7 @@ export default function EducationalInfo() {
 
     return (
         <section>
-            <h1>Educational Information</h1>
+            <h3>Educational Information</h3>
             <form onSubmit={handleSubmit}>
                 <FormInput
                   label="Name of School"

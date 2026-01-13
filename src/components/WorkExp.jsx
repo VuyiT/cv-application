@@ -41,7 +41,7 @@ export default function WorkExp() {
 
     return (
         <section>
-            <h1>Work Experience</h1>
+            <h3>Work Experience</h3>
             <form onSubmit={handleSubmit}>
                 <FormInput
                   label="Company Name"

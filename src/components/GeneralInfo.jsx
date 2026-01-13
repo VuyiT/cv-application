@@ -39,7 +39,7 @@ export default function GeneralInfo() {
 
     return (
         <section>
-            <h1>General Information</h1>
+            <h3>General Information</h3>
             <form onSubmit={handleSubmit}>
                 <FormInput 
                   label="Full Name"
