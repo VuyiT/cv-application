@@ -6,6 +6,25 @@ body {
   margin: 0 auto;
 }
 
+h1, h2 {
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-align: center;
+  color: rgb(43, 38, 38);
+  margin: 0;
+}
+
+h1 {
+  font-size: 1.7rem;
+  margin-top: 40px;
+}
+
+h2 {
+  font-size: 1rem;
+  margin-top: 30px;
+  margin-bottom: 50px;
+}
+
+
 section {
   border: solid 1px black;
   border-radius: 50px;
