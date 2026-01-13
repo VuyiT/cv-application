@@ -1,16 +1,5 @@
 import { useState } from "react";
-
-function FormInput({ label, name, type, value, onChange }) {
-    return <label htmlFor={name}>
-        {label}:{" "}
-        <input 
-          type={type}
-          id={name}
-          name={name}
-          value={value}
-          onChange={onChange} />
-    </label>
-}
+import FormInput from "./FormInput";
 
 export default function GeneralInfo() {
     const [fullName, setFullName] = useState("");
