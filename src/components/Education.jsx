@@ -15,34 +15,38 @@ export default function EducationalInfo() {
     return (
         <section>
             <h1>Educational Information</h1>
-            <FormInput 
-              label="Name of School"
-              name="sName"
-              type="text"
-              value={schoolName}
-              onChange={handleSchoolNameChange}
-            />
-            <FormInput 
-              label="Title of Study"
-              name="sTitle"
-              type="text"
-              value={studyTitle}
-              onChange={handleStudyTitleChange}
-            />
-            <FormInput 
-              label="Start Date"
-              name="sDate"
-              type="date"
-              value={startDate}
-              onChange={handleStartDateChange}
-            />
-            <FormInput 
-              label="End Date"
-              name="eDate"
-              type="date"
-              value={endDate}
-              onChange={handleEndDateChange}
-            />
+            <form>
+                <FormInput
+                  label="Name of School"
+                  name="sName"
+                  type="text"
+                  value={schoolName}
+                  onChange={handleSchoolNameChange}
+                />
+                <FormInput
+                  label="Title of Study"
+                  name="sTitle"
+                  type="text"
+                  value={studyTitle}
+                  onChange={handleStudyTitleChange}
+                />
+                <FormInput
+                  label="Start Date"
+                  name="sDate"
+                  type="date"
+                  value={startDate}
+                  onChange={handleStartDateChange}
+                />
+                <FormInput
+                  label="End Date"
+                  name="eDate"
+                  type="date"
+                  value={endDate}
+                  onChange={handleEndDateChange}
+                />
+
+                <button type="submit">Submit</button>
+            </form>
         </section>
     );
 }
