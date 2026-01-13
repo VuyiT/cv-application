@@ -12,6 +12,12 @@ export default function EducationalInfo() {
     const handleStudyTitleChange = e => setStudyTitle(e.target.value);
     const handleStartDateChange = e => setStartDate(e.target.value);
     const handleEndDateChange = e => setEndDate(e.target.value);
+    const handleSubmit = async (e) => {
+        e.preventDefault();
+        setStatus("submitting");
+        await(submitForm());
+        setStatus("submitted");
+    }
     
     const submitting = status === "submitting";
     const submitted = status === "submitted";
@@ -31,7 +37,7 @@ export default function EducationalInfo() {
     return (
         <section>
             <h1>Educational Information</h1>
-            <form>
+            <form onSubmit={handleSubmit}>
                 <FormInput
                   label="Name of School"
                   name="sName"
@@ -66,4 +72,10 @@ export default function EducationalInfo() {
             </form>
         </section>
     );
+}
+
+function submitForm() {
+    return new Promise(resolve => {
+        setTimeout(resolve, 2000);
+    })
 }
